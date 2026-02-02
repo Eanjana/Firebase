@@ -1,0 +1,9 @@
+<div class="auth-card">
+  <h2>Login</h2>
+
+  <input placeholder="Email" (input)="email.set($any($event.target).value)" />
+  <input type="password" placeholder="Password"
+         (input)="password.set($any($event.target).value)" />
+
+  <button type="button" (click)="login()">Login</button>
+</div>
